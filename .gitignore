@@ -1,0 +1,14 @@
+# Build outputs and binaries
+bin/
+build/
+*.exe
+*.dll
+*.lib
+*.exp
+*.obj
+*.o
+*.pdb
+*.ilk
+
+# Local IDE settings (remove this line if you want to push your VS Code config)
+.vscode/
